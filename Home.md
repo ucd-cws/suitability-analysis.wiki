@@ -1,3 +1,3 @@
 Welcome to the suitability-analysis wiki!
 
-1. Coding Parameters
+1. [[Coding Style]]
