@@ -1,0 +1,2 @@
+## Python version targets
+This code base is currently being developed on Python 3.4 and will be targeting Python 3 first with a goal of also supporting 2.7 for as long as ArcGIS continues to support it.
