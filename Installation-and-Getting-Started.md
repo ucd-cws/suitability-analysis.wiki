@@ -11,7 +11,7 @@ To start with, you will need either ArcGIS Pro (1.1 or up tested, with Python 3.
 * You will need to install [Visual Studio 2008 Express](http://download.microsoft.com/download/8/B/5/8B5804AD-4990-40D0-A6AA-CE894CBBB3DC/VS2008ExpressENUX1397868.iso) in order to compile GDAL.
 
 ### GDAL
-Follow [these instructions for installing GDAL](https://pythongisandstuff.wordpress.com/2011/07/07/installing-gdal-and-ogr-for-python-on-windows/) on Windows
+Follow [these instructions for installing GDAL](https://pythongisandstuff.wordpress.com/2011/07/07/installing-gdal-and-ogr-for-python-on-windows/) on Windows. Install the Core GDAL bindings for Python 3.4 (Visual Studio 2010), the Python Bindings, and the File Geodatabase support.
 
 ## Setting up your Python environment
 Install all packages into your Python environment listen in requirements.txt
